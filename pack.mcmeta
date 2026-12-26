@@ -5,6 +5,9 @@
       "min_inclusive": 57,
       "max_inclusive": 129
     },
+    "min_format": 57,
+    "max_format": 129,
     "description": "Levels SMP - every 10 XP levels = +1 heart, cap 20 hearts at level 100"
   }
 }
+
